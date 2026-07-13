@@ -1,0 +1,26 @@
+# makefile for Virtual Memeory Unit (MMU)
+#
+# usage: make mmu 
+
+# CC=gcc
+# CFLAGS=-Wall
+
+# clean:
+# 	rm -rf *.o
+# 	rm -rf mmu
+	
+# mmu: 
+# 	$(CC) $(CFLAGS) -o mmu mmu.c 
+
+CC=gcc
+CFLAGS=-Wall -std=c11 -g
+TARGET=mmu
+SRC=mmu.c
+
+all: $(TARGET)
+
+$(TARGET): $(SRC)
+	$(CC) $(CFLAGS) -o $(TARGET) $(SRC)
+
+clean:
+	rm -f $(TARGET) *.o output.csv
